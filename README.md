@@ -1,16 +1,19 @@
-# myapp
+# Ugandan Language Translator
 
-A new Flutter project.
+This is a Flutter application that allows users to translate text between English and various Ugandan languages.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+To get started with the app, you will need to have Flutter installed on your machine. You can find instructions on how to install Flutter [here](https://flutter.dev/docs/get-started/install).
 
-A few resources to get you started if this is your first Flutter project:
+Once you have Flutter installed, you can clone this repository and run the following command to install the dependencies:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```
+flutter pub get
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Once the dependencies are installed, you can run the app using the following command:
+
+```
+flutter run
+```
